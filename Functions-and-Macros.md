@@ -1,3 +1,17 @@
+Standard function declaration:
+```javascript
+hello := func(who)
+{
+   print ('hello ' + who)
+}
+```
+
+Or written as a lambda expression:
+```javascript
+hello := who => print ('hello ' + who)
+```
+
+Switch/Case macro:
 ```javascript
 switch :=  func(exp, body.ref)
 {
